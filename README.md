@@ -1,9 +1,9 @@
 # 👋 Hi, I'm Jed
 
-### CS @ University of Toronto | Prev @RBC & @MTO
+### Incoming Software Engineer @ OpenTable
 
-- 📚 Currently studying CS @ the University of Toronto
-- 💫 Aspiring Software Engineer
+- 🎓 CS @ University of Toronto
+- 💻 Past internships @ OpenTable, RBC GAM, and MTO
 
 -----
 
